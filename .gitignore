@@ -1,0 +1,3 @@
+claude-gcp-config.json
+*.log
+.DS_Store
